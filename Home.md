@@ -2,7 +2,7 @@
 
 * January 29, 2025:
 * Location: offline
-* Absent: None
+* Absent: none
 
 📌 Agenda
 * Repository Setup & Configuration 
