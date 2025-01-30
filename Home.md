@@ -10,7 +10,7 @@
 
 🚀 What we learned:
 * Good Git branching practices, in particular:
-1. every change must be made in a separate branch with a PR, 
-2. review 
-3. approve 
-4. merge.
+1. Every change must be made in a separate branch with a PR
+2. Review 
+3. Approve 
+4. Merge.
