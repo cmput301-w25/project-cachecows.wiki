@@ -1,8 +1,11 @@
 📝 Team Meeting Notes
 
 February 8, 2025:
+
 Location: online
+
 Absent: None
+
 TA Presence: No
 
 📌 Agenda
