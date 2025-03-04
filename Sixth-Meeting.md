@@ -13,8 +13,13 @@ TA Presence: No
 Dividing subtasks for project Part 3 in order to achieve a 40% completion mark.
 
 Natalie - User Stories 3.01, 2.02, & 2.03
-Fatin - 
-Ronith - 
+
+Fatin -
+ 
+Ronith -
+ 
 Kathan - 
+
 Cyril - 
+
 Snigdha - Instrumentation Tests 
