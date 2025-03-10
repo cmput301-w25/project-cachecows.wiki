@@ -14,7 +14,7 @@ Addressing feedback regarding Project Part 2.
 
 Dividing subtasks for project Part 3 to achieve a 40% completion mark.
 
-Natalie - Login & Create account activities, as per UI design
+Natalie - Worked on US 03.01.01. Login & Create account activities.
 
 Fatin - Worked on US 1.05.01
 
