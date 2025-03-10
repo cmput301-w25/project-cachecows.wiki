@@ -14,12 +14,12 @@ Dividing subtasks for project Part 3 in order to achieve a 40% completion mark.
 
 Natalie - User Stories 3.01, 2.02, & 2.03
 
-Fatin -
+Fatin - Worked on US 1.06.01.
  
-Ronith -
+Ronith - Worked on US 2.01.01 and 2.04.01 and validation unit tests with Cyril and Kathan. 
  
-Kathan - 
+Kathan - Worked on US 2.01.01 and 2.04.01 and validation unit tests with Ronith and Cyril. 
 
-Cyril - Worked on US 2.01.01 and 2.01.04 with Ronith and validation unit tests
+Cyril - Worked on US 2.01.01 and 2.04.01 and validation unit tests with Ronith and Kathan. 
 
 Snigdha - Instrumentation Tests 
