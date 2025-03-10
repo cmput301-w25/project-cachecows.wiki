@@ -12,7 +12,7 @@ TA Presence: No
 
 Dividing subtasks for project Part 3 in order to achieve a 40% completion mark.
 
-Natalie - Worked on 2.02 and 2.03.
+Natalie - Worked on US 2.02 and 2.03.
 
 Fatin - Worked on US 1.06.01.
  
