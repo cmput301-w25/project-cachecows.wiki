@@ -14,7 +14,7 @@ Dividing subtasks for project Part 3 in order to achieve a 40% completion mark.
 
 Natalie - Worked on US 2.02 and 2.03.
 
-Fatin - Worked on US 1.06.01.
+Fatin - Worked on US 1.05.01 and US 1.06.01 for US 2.02.01.
  
 Ronith - Worked on US 2.01.01 and 2.04.01 and validation unit tests with Cyril and Kathan. 
  
