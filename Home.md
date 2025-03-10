@@ -17,8 +17,23 @@
 # Meeting minutes
 
 [First Meeting](https://github.com/cmput301-w25/project-cachecows/wiki/First-Meeting)
+
 [Second Meeting](https://github.com/cmput301-w25/project-cachecows/wiki/Second-Meeting)
+
 [Third Meeting](https://github.com/cmput301-w25/project-cachecows/wiki/Third-Meeting)
+
 [Fourth Meeting](https://github.com/cmput301-w25/project-cachecows/wiki/Fourth-Meeting)
+
 [Fifth Meeting](https://github.com/cmput301-w25/project-cachecows/wiki/Fifth-Meeting)
+
 [Sixth Meeting ](https://github.com/cmput301-w25/project-cachecows/wiki/Sixth-Meeting)
+
+
+***
+
+# Project Part 3 Deliverables:
+[CRC cards ](https://github.com/cmput301-w25/project-cachecows/wiki/CRC-cards-part-3)
+
+[Updated Mockup](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Mockup-Project-Part-3)
+
+[Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence-Project-Part-3)
