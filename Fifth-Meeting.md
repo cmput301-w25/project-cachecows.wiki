@@ -16,7 +16,7 @@ Dividing subtasks for project Part 3 to achieve a 40% completion mark.
 
 Natalie - Worked on US 03.01.01. Login & Create account activities.
 
-Fatin - Worked on US 1.05.01
+Fatin - Worked on US 1.05.01 and US 1.06.01
 
 Ronith - Worked on US 1.01.01 - 1.04.01 with Cyril and Kathan
 
