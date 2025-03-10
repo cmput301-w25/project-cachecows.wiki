@@ -1,7 +1,7 @@
 ## Team Name:
 CacheCows
 
-## Team Members
+# Team Members
 
 | Name        | CCID   | GitHub Username |
 | ----------- | ------ | --------------- |
@@ -11,3 +11,5 @@ CacheCows
 | Natalie Lysenko | nlysenko | NataliiaLysenko    |
 | Fatin Ahmed             | fatin2   | fatin2343       |
 | Cyril John Maliakal | cyriljo1 | cyriluoa     |
+
+# Meeting minutes
