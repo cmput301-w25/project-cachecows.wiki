@@ -28,6 +28,8 @@
 
 [Sixth Meeting ](https://github.com/cmput301-w25/project-cachecows/wiki/Sixth-Meeting)
 
+[Seventh Meeting](https://github.com/cmput301-w25/project-cachecows/wiki/Seventh-Meeting)
+
 
 ***
 
