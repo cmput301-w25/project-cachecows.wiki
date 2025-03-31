@@ -41,7 +41,7 @@
 # Project Part 3 Deliverables:
 [CRC cards ](https://github.com/cmput301-w25/project-cachecows/wiki/CRC-cards-part-3)
 
-[Updated Mockup](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Mockup-Project-Part-3)
+[Updated Mockup](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Mockup)
 
 [Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence-Project-Part-3)
 
