@@ -13,9 +13,9 @@ Go over the finished app and discuss improvements, check that all of the require
 
 The following task subdivision was discussed:
 
-- Cyril:
+- Cyril: UML diagram
 - Natalie: tests & classes packaging
 - Snigdha: UI mockup
 - Ronith: UML diagram
-- Fatin: 
+- Fatin: CRC cards and tests
 - Kathan: CRC cards
