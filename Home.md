@@ -52,6 +52,6 @@
 
 [Updated Mockup](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Mockup-Final)
 
-[Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence)
+[Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence-Final)
 
 [UML](https://github.com/cmput301-w25/project-cachecows/wiki/UML-FINAL)
