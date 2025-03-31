@@ -18,9 +18,9 @@ TA Presence: Yes
 3. Incorporate new user stories and modify existing ones according to new requirements.
 
 📃 The following task subdivision was discussed: 
-- Cyril: 
+- Cyril: US 04 and 05 with Ronith and Kathan
 - Natalie: US 07.01.01
-- Snigdha:
-- Ronith:
+- Snigdha: US 03
+- Ronith: US 04 and 05 with Cyril and Kathan
 - Fatin: US 06
-- Kathan:
+- Kathan: US 04 and 05 with Ronith and Cyril
