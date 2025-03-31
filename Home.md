@@ -43,7 +43,7 @@
 
 [Updated Mockup](https://github.com/cmput301-w25/project-cachecows/wiki/UI-Mockup)
 
-[Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence)
+[Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/UI-Storyboard-Sequence)
 
 
 # Project Part 4 Deliverables:
