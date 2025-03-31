@@ -44,3 +44,11 @@
 [Updated Mockup](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Mockup-Project-Part-3)
 
 [Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence-Project-Part-3)
+
+
+# Project Part 4 Deliverables:
+[CRC cards ]
+
+[Updated Mockup]
+
+[Updated Storyboard Sequence ]
