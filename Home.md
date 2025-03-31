@@ -45,7 +45,6 @@
 
 [Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/UI-Storyboard-Sequence)
 
-[UML]
 
 
 # Project Part 4 Deliverables:
@@ -55,4 +54,4 @@
 
 [Updated Storyboard Sequence ](https://github.com/cmput301-w25/project-cachecows/wiki/Updated-Storyboard-Sequence)
 
-[UML]
+[UML](https://github.com/cmput301-w25/project-cachecows/wiki/UML-FINAL)
